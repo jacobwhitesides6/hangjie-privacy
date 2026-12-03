@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>航界 · COCKPIT 隐私说明 / Privacy Notice</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.75 system-ui, sans-serif; color: #18242f; background: #f4f7fa; }
+main { max-width: 50rem; margin-inline: auto; padding: 2.5rem 1.25rem 4rem; }
+h1, h2 { line-height: 1.3; margin-bottom: .5rem; }
+section { margin-top: 2.75rem; }
+a { color: #005b82; text-underline-offset: .15em; }
+time { color: #465a68; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<h1>航界 · COCKPIT 正式版隐私说明</h1>
+<p><time datetime="2026-12-03">2026 年 12 月 3 日</time> · <a href="#english" lang="en">English</a></p>
+<p>适用于航界 1.0.0。表盘在手表上读取并显示时间、电量、通知数量、连接状态、活动和健康读数、高度及 Garmin 天气等数据。上述活动和健康数据仅用于本机显示，航界不会将其发送给卖家或 Photon。</p>
+<p>自动区县默认关闭。地点栏使用手动名称时无需定位。开启自动查询并选择地点栏后，会读取近期的天气观测位置或手表缓存定位。优先在手表上匹配北京区县。其他地区需要查询时，会经手机向 Photon 发送四舍五入到小数点后三位的经纬度。手表会缓存匹配结果和相应坐标以减少重复查询。关闭自动区县会清除查询缓存及待查询坐标。</p>
+<p>手表使用 Garmin 提供的应用专用设备标识生成 6 位识别码并离线验证 6 位数字激活码。用户主动提供识别码办理激活时，卖家可在订单系统和本地签发记录中保存订单号、识别码及签发、恢复和迁移记录，用于售后。激活码通过 Garmin Connect IQ 设置同步，表盘不使用联网验码服务器。</p>
+<p>联系人使用 Connect IQ 应用页的「联系开发人员」入口。通过外部渠道购买激活服务的买家也可从原订单联系卖家。</p>
+<p>地图数据 © OpenStreetMap contributors，ODbL 1.0。区县数据由 geoBoundaries 和 Photon 提供。</p>
+<section id="english" lang="en">
+<h2>COCKPIT privacy notice</h2>
+<p><time datetime="2026-12-03">December 3, 2026</time></p>
+<p>This notice covers COCKPIT 1.0.0. The watch face reads time, battery, notification counts, connection status, activity and health readings, altitude and Garmin weather for display on the watch. COCKPIT does not send activity or health readings to the seller or Photon.</p>
+<p>Automatic district lookup is off by default. Entering a place name by hand does not require a location. When automatic lookup is enabled and the footer uses the location field, the watch may use a recent weather observation location or a cached watch location. It first checks Beijing district data on the watch. If a web lookup is needed elsewhere, the connected phone sends latitude and longitude rounded to three decimal places to Photon. Matching results and coordinates are cached on the watch. Turning off automatic lookup clears its lookup cache and pending coordinates.</p>
+<p>The watch generates a six-character device ID from Garmin&#x27;s app-specific device identifier. It checks the six-digit activation code offline. When a buyer supplies the device ID for activation, the seller may keep the order number, device ID, and issuance, recovery or transfer records for support. Connect IQ syncs the activation setting to the watch. COCKPIT does not use an online activation server.</p>
+<p>Contact the developer through the Connect IQ listing. Buyers who purchase optional activation externally can also contact the seller through the original order.</p>
+<p>Map data © OpenStreetMap contributors, ODbL 1.0. District data is provided by geoBoundaries and Photon.</p>
+</section>
+<section>
+<h2>数据与许可 / Data and licenses</h2>
+<ul>
+<li><a href="beijing-districts-odbl.json" download>下载北京区县离线数据 / Download the Beijing district database</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></li>
+<li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://www.geoboundaries.org/">geoBoundaries</a> · <a href="https://photon.komoot.io/">Photon</a></li>
+<li><a href="https://pypi.org/project/lunar-python/1.4.8/">lunar-python 1.4.8</a> · MIT</li>
+</ul>
+<details lang="en"><summary>lunar-python MIT license</summary><pre>MIT License
+
+Copyright (c) 2020 6tail
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre></details>
+</section>
+</main>
+</body>
+</html>
